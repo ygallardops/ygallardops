@@ -39,12 +39,17 @@ Prototipo de consulta pública de colegiatura que responde sin pedir identificac
 
 ## Automatización documental
 
-Herramientas hechas con Google Sheets y Apps Script, sin instalar software.
+Herramientas hechas con Google Apps Script, casi todas sobre Google Sheets, sin instalar software.
 
 | Repositorio | Qué hace | Estado |
 | --- | --- | --- |
-| [**control-papel-bond**](https://github.com/ygallardops/control-papel-bond) | Controla el ingreso y la salida de papel bond A4 con cargo firmado: registra cada movimiento, mantiene el stock y numera las entregas en una planilla para la firma. | [v1.0.0](https://github.com/ygallardops/control-papel-bond/releases/tag/v1.0.0). No es un desarrollo oficial de ninguna institución. |
+| [**control-papel-bond**](https://github.com/ygallardops/control-papel-bond) | Controla el ingreso y la salida de papel bond A4 con cargo firmado: registra cada movimiento, mantiene el stock y numera las entregas en una planilla para la firma. | [Última versión](https://github.com/ygallardops/control-papel-bond/releases/latest). No es un desarrollo oficial de ninguna institución. |
 | [**donde-esta-la-historia**](https://github.com/ygallardops/donde-esta-la-historia) | Apoya el control de préstamos de historias clínicas físicas según la NTS N.° 139-MINSA/2018/DGAIN: salida, devolución, fecha límite y cargo. Guarda solo el número de historia. | En desarrollo. No debe usarse con datos reales sin la aprobación formal de la IPRESS. |
+| [**control-brazaletes**](https://github.com/ygallardops/control-brazaletes) | Controla el ingreso y la salida de brazaletes de identificación de pacientes: registra cada ingreso desde Farmacia y cada entrega, mantiene el stock en rollos y avisa cuando llega al mínimo. | [Última versión](https://github.com/ygallardops/control-brazaletes/releases/latest). No es un desarrollo oficial de ninguna institución. |
+| [**registro-certificados-defuncion**](https://github.com/ygallardops/registro-certificados-defuncion) | Registra los certificados de defunción que llegan al archivo clínico y los envíos de sus copias escaneadas por correo institucional, con código único. | [Última versión](https://github.com/ygallardops/registro-certificados-defuncion/releases/latest). No es un desarrollo oficial de ninguna institución. |
+| [**firma-correo-institucional**](https://github.com/ygallardops/firma-correo-institucional) | Aplicación web para que cada persona configure su firma de Gmail con el formato institucional, sin copiar y pegar HTML ni subir imágenes. | [Última versión](https://github.com/ygallardops/firma-correo-institucional/releases/latest). No es un desarrollo oficial de ninguna institución. |
+
+Las uso en mi trabajo en el hospital, salvo donde-esta-la-historia, que todavía no está en uso. Los datos reales quedan en hojas de la cuenta institucional, con acceso restringido al personal; los repositorios solo contienen el código, y sus capturas usan datos ficticios.
 
 ## Apuntes y laboratorios
 
