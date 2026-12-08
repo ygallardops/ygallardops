@@ -19,18 +19,18 @@
   <g transform="translate(880 70)" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <rect x="0" y="0" width="120" height="156" rx="10" fill="#1c2421" stroke="#2c3833" stroke-width="2"/>
     <path d="M24 36h72M24 60h72M24 84h48M24 108h60" stroke="#8a9993" stroke-width="6"/>
-    <path d="M136 78h44" stroke="#5fb89f" stroke-width="4"/>
-    <path d="M170 66l12 12-12 12" stroke="#5fb89f" stroke-width="4"/>
-    <rect x="196" y="40" width="96" height="76" rx="10" fill="#1d3a32" stroke="#5fb89f" stroke-width="2"/>
-    <path d="M222 78l14 14 30-30" stroke="#5fb89f" stroke-width="6"/>
+    <path d="M136 78h44" stroke="#64c4ac" stroke-width="4"/>
+    <path d="M170 66l12 12-12 12" stroke="#64c4ac" stroke-width="4"/>
+    <rect x="196" y="40" width="96" height="76" rx="10" fill="#1d3a32" stroke="#64c4ac" stroke-width="2"/>
+    <path d="M222 78l14 14 30-30" stroke="#64c4ac" stroke-width="6"/>
   </g>
 
   <g font-family="'Segoe UI', 'Source Sans 3', Helvetica, Arial, sans-serif">
-    <rect x="64" y="64" width="48" height="48" rx="10" fill="#5fb89f"/>
-    <text x="88" y="96" text-anchor="middle" font-size="20" font-weight="700" fill="#0f1513">YG</text>
+    <!-- Ligadura YG del sitio: el brazo derecho de la Y continúa en la barra superior de la G. -->
+    <path transform="translate(64 66) scale(0.75)" fill="#64c4ac" d="M1 8.7H11.55L22.55 27.16L23.43 28.04Q27.38 21.89 30.46 16.61Q33.54 10.01 43.21 8.7H63V17.49H44.09Q38.38 19.25 36.18 24.52L27.82 37.72V55.3H18.15V36.4ZM33.98 35.96Q31.78 36.84 31.78 39.48V49.15C31.78 52.67 35.3 55.3 41.45 55.3H63V28.04H44.97V37.28H54.21V46.51H43.21Q36.18 44.75 33.98 35.96Z"/>
     <text x="128" y="95" font-size="18" fill="#8a9993" letter-spacing="0.5">Trujillo, Perú · yersongallardo.com</text>
     <text x="64" y="176" font-size="56" font-weight="700" fill="#eef3f0">Yerson Gallardo</text>
     <text x="64" y="222" font-size="24" fill="#b9c6c0">Automatización y mejora de procesos · Gestión documental en salud</text>
-    <text x="64" y="256" font-size="24" fill="#5fb89f" font-weight="600">Cloud en AWS y Azure</text>
+    <text x="64" y="256" font-size="24" fill="#64c4ac" font-weight="600">Cloud en AWS y Azure</text>
   </g>
 </svg>
