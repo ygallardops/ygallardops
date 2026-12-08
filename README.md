@@ -9,10 +9,10 @@ Trabajo en la Unidad de Registros Médicos del Hospital Alta Complejidad Virgen 
 
 > **Entender el proceso desde dentro cambia qué automatización tiene sentido proponer.**
 
-[![Web](https://img.shields.io/badge/yersongallardo.com-265f51?style=flat-square)](https://yersongallardo.com)
-[![Proyectos](https://img.shields.io/badge/Casos_de_estudio-265f51?style=flat-square)](https://yersongallardo.com/proyectos/)
-[![Correo](https://img.shields.io/badge/contacto@yersongallardo.com-265f51?style=flat-square)](mailto:contacto@yersongallardo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-265f51?style=flat-square)](https://www.linkedin.com/in/yrgg96/)
+[![Web](assets/badges/yersongallardo-com.svg)](https://yersongallardo.com)
+[![Proyectos](assets/badges/casos-de-estudio.svg)](https://yersongallardo.com/proyectos/)
+[![Correo](assets/badges/contacto-yersongallardo-com.svg)](mailto:contacto@yersongallardo.com)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/yrgg96/)
 
 ## Proyecto destacado
 
@@ -25,16 +25,16 @@ Prototipo de consulta pública de colegiatura que responde sin pedir identificac
 - **Controles anti-extracción sin servidores:** coincidencia exacta, máximo cinco resultados, Turnstile y límite de consultas por IP en el borde de Cloudflare.
 - **Cadena de verificación bloqueante:** CodeQL, Dependency Review y Dependabot en cada cambio, y OWASP ZAP cada semana.
 
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-eef1ef?style=flat-square)
-![D1](https://img.shields.io/badge/D1-eef1ef?style=flat-square)
-![Turnstile](https://img.shields.io/badge/Turnstile-eef1ef?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-eef1ef?style=flat-square)
-![React 19](https://img.shields.io/badge/React_19-eef1ef?style=flat-square)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-eef1ef?style=flat-square)
+![Cloudflare Workers](assets/badges/cloudflare-workers-light.svg)
+![D1](assets/badges/d1-light.svg)
+![Turnstile](assets/badges/turnstile-light.svg)
+![TypeScript](assets/badges/typescript-light.svg)
+![React 19](assets/badges/react-19-light.svg)
+![OpenAPI](assets/badges/openapi-light.svg)
 
-[![Ver la demo](https://img.shields.io/badge/Ver_la_demo-265f51?style=for-the-badge)](https://enfermeros-demo.yersongallardo.com/)
-[![Caso de estudio](https://img.shields.io/badge/Caso_de_estudio-17201d?style=for-the-badge)](https://yersongallardo.com/proyectos/conoce-tu-enfermero/)
-[![Contrato OpenAPI](https://img.shields.io/badge/Contrato_OpenAPI-17201d?style=for-the-badge)](https://github.com/ygallardops/conoce-tu-enfermero-demo/blob/main/openapi/consulta-api.yaml)
+[![Ver la demo](assets/badges/ver-la-demo-cta.svg)](https://enfermeros-demo.yersongallardo.com/)
+[![Caso de estudio](assets/badges/caso-de-estudio-cta.svg)](https://yersongallardo.com/proyectos/conoce-tu-enfermero/)
+[![Contrato OpenAPI](assets/badges/contrato-openapi-cta.svg)](https://github.com/ygallardops/conoce-tu-enfermero-demo/blob/main/openapi/consulta-api.yaml)
 
 <sub>Datos sintéticos. Proyecto personal, sin relación con el Colegio de Enfermeros del Perú.</sub>
 
@@ -73,29 +73,29 @@ No son entregables profesionales: son notas de estudio y prácticas que mantengo
 ## Herramientas
 
 **Cloud** &nbsp;
-![AWS](https://img.shields.io/badge/AWS-265f51?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-265f51?style=flat-square)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-265f51?style=flat-square)
+![AWS](assets/badges/aws.svg)
+![Azure](assets/badges/azure.svg)
+![Cloudflare](assets/badges/cloudflare.svg)
 
 **Desarrollo** &nbsp;
-![.NET](https://img.shields.io/badge/.NET_Core-265f51?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-265f51?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-265f51?style=flat-square)
-![Python](https://img.shields.io/badge/Python-265f51?style=flat-square)
+![.NET](assets/badges/net-core.svg)
+![SQL Server](assets/badges/sql-server.svg)
+![TypeScript](assets/badges/typescript.svg)
+![Python](assets/badges/python.svg)
 
 **Automatización** &nbsp;
-![Bash](https://img.shields.io/badge/Bash-265f51?style=flat-square)
-![PowerShell](https://img.shields.io/badge/PowerShell-265f51?style=flat-square)
-![Terraform](https://img.shields.io/badge/Terraform-265f51?style=flat-square)
-![Ansible](https://img.shields.io/badge/Ansible-265f51?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-265f51?style=flat-square)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-265f51?style=flat-square)
+![Bash](assets/badges/bash.svg)
+![PowerShell](assets/badges/powershell.svg)
+![Terraform](assets/badges/terraform.svg)
+![Ansible](assets/badges/ansible.svg)
+![GitHub Actions](assets/badges/github-actions.svg)
+![Google Apps Script](assets/badges/google-apps-script.svg)
 
 **Salud** &nbsp;
-![ESSI](https://img.shields.io/badge/ESSI-265f51?style=flat-square)
-![SGD](https://img.shields.io/badge/SGD-265f51?style=flat-square)
-![HIS MINSA](https://img.shields.io/badge/HIS_MINSA-265f51?style=flat-square)
-![SISCAP](https://img.shields.io/badge/SISCAP-265f51?style=flat-square)
+![ESSI](assets/badges/essi.svg)
+![SGD](assets/badges/sgd.svg)
+![HIS MINSA](assets/badges/his-minsa.svg)
+![SISCAP](assets/badges/siscap.svg)
 
 <details>
 <summary><b>Ver el detalle de servicios y funciones</b></summary>
@@ -111,6 +111,6 @@ No son entregables profesionales: son notas de estudio y prácticas que mantengo
 
 ## Certificaciones
 
-![OCI 2025 Foundations](https://img.shields.io/badge/Oracle-OCI_2025_Foundations_Associate-17201d?style=flat-square&labelColor=265f51)
-![AZ-900](https://img.shields.io/badge/Microsoft-Azure_Fundamentals_(AZ--900)-17201d?style=flat-square&labelColor=265f51)
-![Scrum Fundamentals](https://img.shields.io/badge/SCRUMstudy-Scrum_Fundamentals_(SFC)-17201d?style=flat-square&labelColor=265f51)
+![OCI 2025 Foundations](assets/badges/oracle-oci-2025-foundations-associate.svg)
+![AZ-900](assets/badges/microsoft-azure-fundamentals-az-900.svg)
+![Scrum Fundamentals](assets/badges/scrumstudy-scrum-fundamentals-sfc.svg)
