@@ -92,6 +92,8 @@ No son entregables profesionales: son notas de estudio y prácticas que mantengo
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-265f51?style=flat-square)
 
 **Salud** &nbsp;
+![ESSI](https://img.shields.io/badge/ESSI-265f51?style=flat-square)
+![SGD](https://img.shields.io/badge/SGD-265f51?style=flat-square)
 ![HIS MINSA](https://img.shields.io/badge/HIS_MINSA-265f51?style=flat-square)
 ![SISCAP](https://img.shields.io/badge/SISCAP-265f51?style=flat-square)
 
