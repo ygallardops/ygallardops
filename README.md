@@ -114,3 +114,11 @@ No son entregables profesionales: son notas de estudio y prácticas que mantengo
 ![OCI 2025 Foundations](assets/badges/oracle-oci-2025-foundations-associate.svg)
 ![AZ-900](assets/badges/microsoft-azure-fundamentals-az-900.svg)
 ![Scrum Fundamentals](assets/badges/scrumstudy-scrum-fundamentals-sfc.svg)
+
+## Cómo está hecho este perfil
+
+[![Partes del perfil de GitHub y sitios que enlaza](docs/arquitectura/1-uso-del-perfil.png)](docs/arquitectura/1-uso-del-perfil.png)
+
+| Diagrama | Qué responde |
+| --- | --- |
+| [Uso del perfil](docs/arquitectura/1-uso-del-perfil.png) | Qué partes tiene y qué ocurre al visitarlo (C4, contenedores). Se edita en [`arquitectura.drawio`](docs/arquitectura/arquitectura.drawio). |
