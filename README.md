@@ -117,8 +117,14 @@ No son entregables profesionales: son notas de estudio y prácticas que mantengo
 
 ## Cómo está hecho este perfil
 
+<details>
+<summary><b>Ver el diagrama de arquitectura</b></summary>
+<br>
+
 [![Partes del perfil de GitHub y sitios que enlaza](docs/arquitectura/1-uso-del-perfil.png)](docs/arquitectura/1-uso-del-perfil.png)
 
 | Diagrama | Qué responde |
 | --- | --- |
 | [Uso del perfil](docs/arquitectura/1-uso-del-perfil.png) | Qué partes tiene y qué ocurre al visitarlo (C4, contenedores). Se edita en [`arquitectura.drawio`](docs/arquitectura/arquitectura.drawio). |
+
+</details>
