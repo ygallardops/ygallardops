@@ -5,7 +5,7 @@
 
 <br>
 
-Trabajo en la Unidad de Registros Médicos del Hospital Alta Complejidad Virgen de la Puerta - EsSalud, donde gran parte del trabajo documental todavía se hace a mano. Antes operé infraestructura en AWS, Azure y servidores on-premises durante más de dos años en NTT DATA, y antes de eso hice desarrollo backend con .NET.
+Trabajo en la Unidad de Registros Médicos de un hospital de EsSalud, en Trujillo, en gestión documental y mejora de procesos. Antes operé infraestructura en AWS, Azure y servidores on-premises durante más de dos años en NTT DATA, y antes de eso hice desarrollo backend con .NET.
 
 > **Entender el proceso desde dentro cambia qué automatización tiene sentido proponer.**
 
@@ -59,13 +59,13 @@ No son entregables profesionales: son notas de estudio y prácticas que mantengo
 
 | Repositorio | Qué contiene |
 | --- | --- |
-| [**devops-notes**](https://github.com/ygallardops/devops-notes) | Apuntes de troubleshooting en Azure reunidos durante mi trabajo en soporte. Por ahora, diagnóstico de pods en AKS. [Leer en línea](https://notas.yersongallardo.com/) |
+| [**devops-notes**](https://github.com/ygallardops/devops-notes) | Apuntes de infraestructura, algunos de mi trabajo en soporte y otros de mis propios proyectos: diagnóstico de pods en AKS, roles de Ansible, automatización en Python y Bash, y GitHub Pages con dominio propio. [Leer en línea](https://notas.yersongallardo.com/) |
 | [**ansible-playbooks**](https://github.com/ygallardops/ansible-playbooks) | Playbooks de práctica para configurar servidores Linux, instalar Docker y aplicar hardening básico. |
 | [**ops-automation**](https://github.com/ygallardops/ops-automation) | Ejercicios de automatización operativa en Python y Bash, con pruebas y CI. |
 
 ## Trayectoria
 
-- **Hoy:** Digitador Asistencial en la Unidad de Registros Médicos del Hospital Alta Complejidad Virgen de la Puerta - EsSalud.
+- **Hoy:** Digitador Asistencial en la Unidad de Registros Médicos del Hospital de Alta Complejidad Virgen de la Puerta - EsSalud.
 - **NTT DATA, más de dos años:** operación de infraestructura en AWS, Azure y on-premises. Pasé del soporte de primer nivel al de segundo nivel.
 - **Antes:** soporte de aplicaciones y desarrollo backend con .NET y SQL Server para empresas del Grupo Romero.
 - **Formación:** bachiller en Ingeniería de Sistemas Computacionales (UPN) y profesional técnico en Computación e Informática (Cibertec).
